@@ -118,7 +118,7 @@ html body .tnLb,html body .tnLb.hint{background-image:linear-gradient(90deg,#FF5
 html body #tnMsg.big small{display:table;margin:0 auto;color:transparent!important;-webkit-background-clip:text;background-clip:text;background-image:linear-gradient(90deg,#FF5F1F,#FF2A6D,#FF003C)!important}
 
 </style>
-<script id="pwSquare">
+<script id="pwReset">/* 2026-12-11 ユーザー指示：全員の持ち物（装備・コイン・ガチャの結果・コレクションの記録）を1回だけ0にする。各端末で、この版を初めて開いたときに1度だけ消す。名前・色などの設定（oceanvd）は残す。もう一度全員を消すときは R の値を変える */(()=>{const R="2026-12-11";try{if(localStorage.getItem("pwResetV")!==R){localStorage.removeItem("pwEquipmentV1");localStorage.removeItem("pwMetaV1");localStorage.setItem("pwResetV",R)}}catch(e){}})()</script><script id="pwSquare">
 /* 2026-12-09 ウィンドウ・タブ・画面の枠の角丸をなくす（ユーザー指示）。CSS の border-radius を 0 にする。
    残すもの：% で指定した丸（50% など）、幅と高さが同じ丸、形の絵（値が複数のもの）。あとから足される <style> も直す */
 (()=>{const fix=sh=>{let R;try{R=sh.cssRules}catch{return}if(!R)return;for(const r of R){if(r.cssRules&&!r.style){fix(r);continue}const st=r.style;if(!st)continue;const v=st.getPropertyValue("border-radius")||st.borderTopLeftRadius;if(!v||v==="0"||v==="0px")continue;if(/%/.test(v)||/\s/.test(v.trim()))continue;const w=st.width,h=st.height;if(w&&w===h)continue;if(r.selectorText&&/\.(fpX|tnB)|#tutQ|#colPick|\.lbCols|#tnChg|\.lbTM i/.test(r.selectorText))continue;st.setProperty("border-radius","0",st.getPropertyPriority("border-radius"))}if(R)for(const r of R)if(r.cssRules&&r.style)fix(r)};

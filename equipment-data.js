@@ -586,8 +586,8 @@ window.PW_DATA={
     }
   ],
   "economy": {
-    "cost": 3,
-    "win": 3,
+    "cost": 10,
+    "win": 2,
     "loss": 1,
     "starterCostume": "コモン",
     "starterRacket": "ラケット",

@@ -23,7 +23,7 @@ const all=k=>(k==='c'?D.costumes:D.rackets).length;
 const maxUse=()=>Math.max(0,...Object.values(M.use.c),...Object.values(M.use.r));
 /* ランク（2026-12-11 ユーザー指定）：アイアン・ブロンズ・シルバー・ゴールド・プラチナ。タイトルの名前の前には付けず、字の色と前のバッジの色で分ける。色は色見本から（暫定） */
 const RANK=[['アイアン','#5C5C75'],['ブロンズ','#FF5F1F'],['シルバー','#F0F0F7'],['ゴールド','#FFB300'],['プラチナ','#B0F7FF']];
-const COIN=3/*段をクリアするたびのコイン（暫定）*/;
+const COIN=2/*段をクリアするたびのコイン（2026-12-11 ユーザー指定）*/;
 const AX=['操作技術','攻撃能力','守備能力','試合関与','戦術理解'];
 /* セット：コスチュームの順に、合うラケットと組にする。ラケットを持てないコスチューム（ガンタンク）は それ1つで そろう（2026-12-10 ユーザー指示） */
 const SETS=()=>D.costumes.map(c=>c.canEquipRacket===false?[c.name,null]:[c.name,(D.rackets.find(r=>r.matchingCostume===c.name)||{}).name]).filter(([c,r])=>r!==undefined);
